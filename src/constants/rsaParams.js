@@ -1,0 +1,9 @@
+export const P = 61;
+export const Q = 53;
+export const N = 3233;
+export const PHI_N = 3120;
+export const E = 17;
+export const D = 2753;
+export const PUBLIC_KEY = { n: N, e: E };
+export const PRIVATE_KEY = { n: N, d: D };
+export const MAX_CHAR_CODE = N - 1;
